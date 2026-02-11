@@ -1,0 +1,1296 @@
+.
+├── CMakeLists.txt -> /opt/ros/melodic/share/catkin/cmake/toplevel.cmake
+├── FileTree.txt
+├── interbotix_ros_core
+│   ├── images
+│   │   ├── core_banner.png
+│   │   ├── core_irros_structure.png
+│   │   └── core_repo_structure.png
+│   ├── interbotix_ros_slate
+│   │   ├── CATKIN_IGNORE
+│   │   ├── interbotix_ros_slate
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   ├── interbotix_slate_driver
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── include
+│   │   │   │   └── interbotix_slate_driver
+│   │   │   │       ├── base_driver.h
+│   │   │   │       ├── od_index.h
+│   │   │   │       ├── serial_driver.h
+│   │   │   │       └── slate_base.h
+│   │   │   ├── lib
+│   │   │   │   └── libchassis_driver.so
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── src
+│   │   │       ├── base_driver.cpp
+│   │   │       ├── slate_base.cpp
+│   │   │       └── slate_base_node.cpp
+│   │   └── interbotix_slate_msgs
+│   │       ├── CMakeLists.txt
+│   │       ├── package.xml
+│   │       └── srv
+│   │           └── SetString.srv
+│   ├── interbotix_ros_uxarms
+│   │   ├── CATKIN_IGNORE
+│   │   ├── images
+│   │   │   └── xarm_api_banner.png
+│   │   ├── README.md
+│   │   ├── xarm_api
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── include
+│   │   │   │   ├── xarm
+│   │   │   │   │   ├── common
+│   │   │   │   │   │   ├── crc16.h
+│   │   │   │   │   │   ├── data_type.h
+│   │   │   │   │   │   └── queue_memcpy.h
+│   │   │   │   │   ├── connect.h
+│   │   │   │   │   ├── debug
+│   │   │   │   │   │   └── debug_print.h
+│   │   │   │   │   ├── instruction
+│   │   │   │   │   │   ├── servo3_config.h
+│   │   │   │   │   │   ├── uxbus_cmd_config.h
+│   │   │   │   │   │   ├── uxbus_cmd.h
+│   │   │   │   │   │   ├── uxbus_cmd_ser.h
+│   │   │   │   │   │   └── uxbus_cmd_tcp.h
+│   │   │   │   │   ├── linux
+│   │   │   │   │   │   ├── network.h
+│   │   │   │   │   │   └── thread.h
+│   │   │   │   │   ├── port
+│   │   │   │   │   │   ├── serial.h
+│   │   │   │   │   │   └── socket.h
+│   │   │   │   │   ├── report_data.h
+│   │   │   │   │   └── xarm_config.h
+│   │   │   │   ├── xarm_driver.h
+│   │   │   │   └── xarm_ros_client.h
+│   │   │   ├── package.xml
+│   │   │   ├── scripts
+│   │   │   │   └── servo_cartesian_test.py
+│   │   │   ├── src
+│   │   │   │   ├── xarm
+│   │   │   │   │   ├── common
+│   │   │   │   │   │   ├── crc16.cc
+│   │   │   │   │   │   └── queue_memcpy.cc
+│   │   │   │   │   ├── connect.cc
+│   │   │   │   │   ├── debug
+│   │   │   │   │   │   └── debug_print.cc
+│   │   │   │   │   ├── instruction
+│   │   │   │   │   │   ├── uxbus_cmd.cc
+│   │   │   │   │   │   ├── uxbus_cmd_ser.cc
+│   │   │   │   │   │   └── uxbus_cmd_tcp.cc
+│   │   │   │   │   ├── linux
+│   │   │   │   │   │   ├── network.cc
+│   │   │   │   │   │   └── thread.cc
+│   │   │   │   │   ├── port
+│   │   │   │   │   │   ├── serial.cc
+│   │   │   │   │   │   └── socket.cc
+│   │   │   │   │   └── report_data.cc
+│   │   │   │   ├── xarm_driver.cpp
+│   │   │   │   ├── xarm_driver_node.cpp
+│   │   │   │   └── xarm_ros_client.cpp
+│   │   │   └── test
+│   │   │       ├── example1_report_norm.cc
+│   │   │       ├── move_test.cpp
+│   │   │       ├── servo_cartesian_test.cpp
+│   │   │       └── test_tool_modbus.cpp
+│   │   └── xarm_msgs
+│   │       ├── CMakeLists.txt
+│   │       ├── msg
+│   │       │   ├── IOState.msg
+│   │       │   └── RobotMsg.msg
+│   │       ├── package.xml
+│   │       ├── ReadMe.md
+│   │       └── srv
+│   │           ├── ClearErr.srv
+│   │           ├── ConfigToolModbus.srv
+│   │           ├── GetAnalogIO.srv
+│   │           ├── GetControllerDigitalIO.srv
+│   │           ├── GetDigitalIO.srv
+│   │           ├── GetErr.srv
+│   │           ├── GripperConfig.srv
+│   │           ├── GripperMove.srv
+│   │           ├── GripperState.srv
+│   │           ├── Move.srv
+│   │           ├── SetAxis.srv
+│   │           ├── SetDigitalIO.srv
+│   │           ├── SetInt16.srv
+│   │           ├── SetLoad.srv
+│   │           ├── SetToolModbus.srv
+│   │           └── TCPOffset.srv
+│   ├── interbotix_ros_xseries
+│   │   ├── dynamixel_workbench_toolbox
+│   │   │   ├── CHANGELOG.rst
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── examples
+│   │   │   │   ├── CATKIN_IGNORE
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   └── src
+│   │   │   │       ├── a_Model_Scan.cpp
+│   │   │   │       ├── b_Ping.cpp
+│   │   │   │       ├── c_ID_Change.cpp
+│   │   │   │       ├── d_BPS_Change.cpp
+│   │   │   │       ├── e_Mode_Change.cpp
+│   │   │   │       ├── f_Reboot.cpp
+│   │   │   │       ├── g_Reset.cpp
+│   │   │   │       ├── h_Position.cpp
+│   │   │   │       ├── i_Velocity.cpp
+│   │   │   │       ├── j_Current_Based_Position.cpp
+│   │   │   │       ├── k_Read_Write.cpp
+│   │   │   │       ├── l_Sync_Write.cpp
+│   │   │   │       ├── m_Sync_Read_Write.cpp
+│   │   │   │       ├── n_Bulk_Read_Write.cpp
+│   │   │   │       ├── o_Find_Dynamixel.cpp
+│   │   │   │       └── p_Monitor.cpp
+│   │   │   ├── include
+│   │   │   │   └── dynamixel_workbench_toolbox
+│   │   │   │       ├── dynamixel_driver.h
+│   │   │   │       ├── dynamixel_item.h
+│   │   │   │       ├── dynamixel_tool.h
+│   │   │   │       └── dynamixel_workbench.h
+│   │   │   ├── library.properties
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── src
+│   │   │       ├── DynamixelWorkbench.h
+│   │   │       └── dynamixel_workbench_toolbox
+│   │   │           ├── dynamixel_driver.cpp
+│   │   │           ├── dynamixel_item.cpp
+│   │   │           ├── dynamixel_tool.cpp
+│   │   │           └── dynamixel_workbench.cpp
+│   │   ├── interbotix_ros_xseries
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   ├── interbotix_xs_msgs
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── msg
+│   │   │   │   ├── ArmJoy.msg
+│   │   │   │   ├── HexJoy.msg
+│   │   │   │   ├── JointGroupCommand.msg
+│   │   │   │   ├── JointSingleCommand.msg
+│   │   │   │   ├── JointTemps.msg
+│   │   │   │   ├── JointTrajectoryCommand.msg
+│   │   │   │   ├── LocobotJoy.msg
+│   │   │   │   └── TurretJoy.msg
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── srv
+│   │   │       ├── MotorGains.srv
+│   │   │       ├── OperatingModes.srv
+│   │   │       ├── Reboot.srv
+│   │   │       ├── RegisterValues.srv
+│   │   │       ├── RobotInfo.srv
+│   │   │       └── TorqueEnable.srv
+│   │   ├── interbotix_xs_sdk
+│   │   │   ├── 99-interbotix-udev.rules
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── mode_configs_template.yaml
+│   │   │   │   └── motor_configs_template.yaml
+│   │   │   ├── images
+│   │   │   │   ├── wizard_options.png
+│   │   │   │   └── xs_sdk_banner.png
+│   │   │   ├── include
+│   │   │   │   └── interbotix_xs_sdk
+│   │   │   │       └── xs_sdk_obj.h
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── scripts
+│   │   │   │   └── xs_sdk_sim
+│   │   │   ├── src
+│   │   │   │   ├── xs_sdk.cpp
+│   │   │   │   └── xs_sdk_obj.cpp
+│   │   │   └── TROUBLESHOOTING.md
+│   │   └── README.md
+│   ├── LICENSE
+│   └── README.md
+├── interbotix_ros_core.zip
+├── interbotix_ros_manipulators
+│   ├── CITATION.cff
+│   ├── images
+│   │   ├── manipulator_banner.png
+│   │   └── manipulator_repo_structure.png
+│   ├── interbotix_ros_uxarms
+│   │   ├── CATKIN_IGNORE
+│   │   ├── examples
+│   │   │   ├── interbotix_uxarm_joy
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── images
+│   │   │   │   │   ├── ps3.jpg
+│   │   │   │   │   ├── ps4.jpg
+│   │   │   │   │   └── uxarm_joy_flowchart.png
+│   │   │   │   ├── launch
+│   │   │   │   │   └── uxarm_joy.launch
+│   │   │   │   ├── msg
+│   │   │   │   │   └── ArmJoy.msg
+│   │   │   │   ├── package.xml
+│   │   │   │   ├── README.md
+│   │   │   │   ├── scripts
+│   │   │   │   │   └── uxarm_robot
+│   │   │   │   └── src
+│   │   │   │       └── uxarm_joy.cpp
+│   │   │   ├── interbotix_uxarm_moveit_interface
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   ├── uxarm5.yaml
+│   │   │   │   │   ├── uxarm6.yaml
+│   │   │   │   │   └── uxarm7.yaml
+│   │   │   │   ├── images
+│   │   │   │   │   ├── moveit_interface_gui.png
+│   │   │   │   │   └── uxarm_moveit_interface_flowchart.png
+│   │   │   │   ├── launch
+│   │   │   │   │   └── uxarm_moveit_interface.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   └── README.md
+│   │   │   └── python_demos
+│   │   │       ├── bartender.py
+│   │   │       ├── ee_cartesian_trajectory.py
+│   │   │       ├── ee_pose_components_mr.py
+│   │   │       ├── ee_pose_components_ux.py
+│   │   │       ├── ee_pose_matrix_control.py
+│   │   │       ├── gripper_control.py
+│   │   │       ├── images
+│   │   │       │   ├── transformation_matrix.png
+│   │   │       │   ├── uxarm_python_demos_flowchart.png
+│   │   │       │   └── uxarm_python_demos_frames.png
+│   │   │       ├── joint_position_control.py
+│   │   │       └── README.md
+│   │   ├── images
+│   │   │   ├── network_config.png
+│   │   │   ├── uxarm_banner.png
+│   │   │   └── uxarm_irros_structure.png
+│   │   ├── install
+│   │   │   ├── amd64
+│   │   │   │   └── uxarm_amd64_install.sh
+│   │   │   ├── rpi4
+│   │   │   │   └── uxarm_rpi4_install.sh
+│   │   │   └── uxarm_remote_install.sh
+│   │   ├── interbotix_uxarm_control
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── uxarm5.yaml
+│   │   │   │   ├── uxarm6.yaml
+│   │   │   │   └── uxarm7.yaml
+│   │   │   ├── images
+│   │   │   │   └── uxarm_control_flowchart.png
+│   │   │   ├── launch
+│   │   │   │   └── uxarm_control.launch
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── src
+│   │   │       └── gripper_pub.cpp
+│   │   ├── interbotix_uxarm_descriptions
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── images
+│   │   │   │   └── uxarm_description_flowchart.png
+│   │   │   ├── launch
+│   │   │   │   ├── remote_view.launch
+│   │   │   │   └── uxarm_description.launch
+│   │   │   ├── meshes
+│   │   │   │   ├── uxarm5_meshes
+│   │   │   │   │   ├── uxarm5_base.STL
+│   │   │   │   │   ├── uxarm5_link1.STL
+│   │   │   │   │   ├── uxarm5_link2.STL
+│   │   │   │   │   ├── uxarm5_link3.STL
+│   │   │   │   │   ├── uxarm5_link4.STL
+│   │   │   │   │   └── uxarm5_link5.STL
+│   │   │   │   ├── uxarm6_meshes
+│   │   │   │   │   ├── uxarm6_base.stl
+│   │   │   │   │   ├── uxarm6_link1.stl
+│   │   │   │   │   ├── uxarm6_link2.stl
+│   │   │   │   │   ├── uxarm6_link3.stl
+│   │   │   │   │   ├── uxarm6_link4.stl
+│   │   │   │   │   ├── uxarm6_link5.stl
+│   │   │   │   │   └── uxarm6_link6.stl
+│   │   │   │   ├── uxarm7_meshes
+│   │   │   │   │   ├── uxarm7_base.STL
+│   │   │   │   │   ├── uxarm7_link1.STL
+│   │   │   │   │   ├── uxarm7_link2.STL
+│   │   │   │   │   ├── uxarm7_link3.STL
+│   │   │   │   │   ├── uxarm7_link4.STL
+│   │   │   │   │   ├── uxarm7_link5.STL
+│   │   │   │   │   ├── uxarm7_link6.STL
+│   │   │   │   │   └── uxarm7_link7.STL
+│   │   │   │   └── uxarm_gripper_meshes
+│   │   │   │       ├── gripper_base.stl
+│   │   │   │       ├── left_finger.stl
+│   │   │   │       ├── left_inner_knuckle.stl
+│   │   │   │       ├── left_outer_knuckle.stl
+│   │   │   │       ├── right_finger.stl
+│   │   │   │       ├── right_inner_knuckle.stl
+│   │   │   │       └── right_outer_knuckle.stl
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── rviz
+│   │   │   │   └── uxarm_description.rviz
+│   │   │   └── urdf
+│   │   │       ├── uxarm5.urdf.xacro
+│   │   │       ├── uxarm6.urdf.xacro
+│   │   │       ├── uxarm7.urdf.xacro
+│   │   │       └── uxarm_gripper.urdf.xacro
+│   │   ├── interbotix_uxarm_gazebo
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── position_controllers
+│   │   │   │   │   ├── uxarm5_position_controllers.yaml
+│   │   │   │   │   ├── uxarm6_position_controllers.yaml
+│   │   │   │   │   └── uxarm7_position_controllers.yaml
+│   │   │   │   ├── trajectory_controllers
+│   │   │   │   │   ├── uxarm5_trajectory_controllers.yaml
+│   │   │   │   │   ├── uxarm6_trajectory_controllers.yaml
+│   │   │   │   │   └── uxarm7_trajectory_controllers.yaml
+│   │   │   │   ├── uxarm_configs.gazebo
+│   │   │   │   └── uxarm_gripper_configs.gazebo
+│   │   │   ├── images
+│   │   │   │   └── uxarm_gazebo_flowchart.png
+│   │   │   ├── launch
+│   │   │   │   └── uxarm_gazebo.launch
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── worlds
+│   │   │       └── uxarm_gazebo.world
+│   │   ├── interbotix_uxarm_moveit
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── chomp_planning.yaml
+│   │   │   │   ├── controllers
+│   │   │   │   │   ├── 5dof_all_controllers.yaml
+│   │   │   │   │   ├── 5dof_arm_controllers.yaml
+│   │   │   │   │   ├── 6dof_all_controllers.yaml
+│   │   │   │   │   ├── 6dof_arm_controllers.yaml
+│   │   │   │   │   ├── 7dof_all_controllers.yaml
+│   │   │   │   │   └── 7dof_arm_controllers.yaml
+│   │   │   │   ├── fake_controllers
+│   │   │   │   │   ├── 5dof_all_controllers.yaml
+│   │   │   │   │   ├── 5dof_arm_controllers.yaml
+│   │   │   │   │   ├── 6dof_all_controllers.yaml
+│   │   │   │   │   ├── 6dof_arm_controllers.yaml
+│   │   │   │   │   ├── 7dof_all_controllers.yaml
+│   │   │   │   │   └── 7dof_arm_controllers.yaml
+│   │   │   │   ├── joint_limits
+│   │   │   │   │   ├── 5dof_all_joint_limits.yaml
+│   │   │   │   │   ├── 5dof_arm_joint_limits.yaml
+│   │   │   │   │   ├── 6dof_all_joint_limits.yaml
+│   │   │   │   │   ├── 6dof_arm_joint_limits.yaml
+│   │   │   │   │   ├── 7dof_all_joint_limits.yaml
+│   │   │   │   │   └── 7dof_arm_joint_limits.yaml
+│   │   │   │   ├── kinematics.yaml
+│   │   │   │   ├── ompl_planning.yaml
+│   │   │   │   ├── sensors_3d.yaml
+│   │   │   │   └── srdf
+│   │   │   │       ├── uxarm5.srdf.xacro
+│   │   │   │       ├── uxarm6.srdf.xacro
+│   │   │   │       └── uxarm7.srdf.xacro
+│   │   │   ├── images
+│   │   │   │   └── uxarm_moveit_flowchart.png
+│   │   │   ├── launch
+│   │   │   │   ├── chomp_planning_pipeline.launch.xml
+│   │   │   │   ├── default_warehouse_db.launch
+│   │   │   │   ├── joystick_control.launch
+│   │   │   │   ├── move_group.launch
+│   │   │   │   ├── moveit.rviz
+│   │   │   │   ├── moveit_rviz.launch
+│   │   │   │   ├── ompl_planning_pipeline.launch.xml
+│   │   │   │   ├── planning_context.launch
+│   │   │   │   ├── planning_pipeline.launch.xml
+│   │   │   │   ├── run_benchmark_ompl.launch
+│   │   │   │   ├── sensor_manager.launch.xml
+│   │   │   │   ├── setup_assistant.launch
+│   │   │   │   ├── trajectory_execution.launch.xml
+│   │   │   │   ├── uxarm_moveit_controller_manager.launch.xml
+│   │   │   │   ├── uxarm_moveit.launch
+│   │   │   │   ├── uxarm_moveit_sensor_manager.launch.xml
+│   │   │   │   ├── warehouse.launch
+│   │   │   │   └── warehouse_settings.launch.xml
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   ├── interbotix_uxarm_ros_control
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── 5dof_controllers.yaml
+│   │   │   │   ├── 6dof_controllers.yaml
+│   │   │   │   ├── 7dof_controllers.yaml
+│   │   │   │   └── hardware.yaml
+│   │   │   ├── images
+│   │   │   │   └── uxarm_ros_control_flowchart.png
+│   │   │   ├── launch
+│   │   │   │   └── uxarm_ros_control.launch
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── interbotix_ros_xsarms
+│   │   ├── examples
+│   │   │   ├── interbotix_ros_xsarms_examples
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── package.xml
+│   │   │   │   └── README.md
+│   │   │   ├── interbotix_xsarm_diagnostic_tool
+│   │   │   │   ├── bag
+│   │   │   │   │   └── waist_diagnostics.bag
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   ├── listener.yaml
+│   │   │   │   │   └── modes.yaml
+│   │   │   │   ├── data
+│   │   │   │   │   ├── waist_diagnostics.csv
+│   │   │   │   │   └── wx200_waist_diagnostics.png
+│   │   │   │   ├── launch
+│   │   │   │   │   ├── xsarm_diagnostic_listener.launch
+│   │   │   │   │   └── xsarm_diagnostic_tool.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   ├── README.md
+│   │   │   │   ├── scripts
+│   │   │   │   │   └── bag2csv.py
+│   │   │   │   └── src
+│   │   │   │       ├── xsarm_diagnostic_listener.cpp
+│   │   │   │       └── xsarm_diagnostic_tool.cpp
+│   │   │   ├── interbotix_xsarm_dual
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   ├── modes_1.yaml
+│   │   │   │   │   └── modes_2.yaml
+│   │   │   │   ├── launch
+│   │   │   │   │   └── xsarm_dual.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   ├── README.md
+│   │   │   │   ├── rviz
+│   │   │   │   │   └── xsarm_dual.rviz
+│   │   │   │   └── scripts
+│   │   │   │       └── xsarm_dual.py
+│   │   │   ├── interbotix_xsarm_dual_joy
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   ├── modes_1.yaml
+│   │   │   │   │   └── modes_2.yaml
+│   │   │   │   ├── launch
+│   │   │   │   │   └── xsarm_dual_joy.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   ├── README.md
+│   │   │   │   └── rviz
+│   │   │   │       └── xsarm_dual_joy.rviz
+│   │   │   ├── interbotix_xsarm_joy
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   └── modes.yaml
+│   │   │   │   ├── launch
+│   │   │   │   │   └── xsarm_joy.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   ├── README.md
+│   │   │   │   ├── scripts
+│   │   │   │   │   └── xsarm_robot
+│   │   │   │   └── src
+│   │   │   │       └── xsarm_joy.cpp
+│   │   │   ├── interbotix_xsarm_moveit_interface
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   ├── mobile_px100.yaml
+│   │   │   │   │   ├── mobile_wx200.yaml
+│   │   │   │   │   ├── mobile_wx250s.yaml
+│   │   │   │   │   ├── modes.yaml
+│   │   │   │   │   ├── px100.yaml
+│   │   │   │   │   ├── px150.yaml
+│   │   │   │   │   ├── rx150.yaml
+│   │   │   │   │   ├── rx200.yaml
+│   │   │   │   │   ├── vx250.yaml
+│   │   │   │   │   ├── vx300s.yaml
+│   │   │   │   │   ├── vx300.yaml
+│   │   │   │   │   ├── wx200.yaml
+│   │   │   │   │   ├── wx250s.yaml
+│   │   │   │   │   └── wx250.yaml
+│   │   │   │   ├── launch
+│   │   │   │   │   └── xsarm_moveit_interface.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   └── README.md
+│   │   │   ├── interbotix_xsarm_pid
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   ├── gains.yaml
+│   │   │   │   │   └── modes.yaml
+│   │   │   │   ├── include
+│   │   │   │   │   └── interbotix_xsarm_pid
+│   │   │   │   │       └── pid.h
+│   │   │   │   ├── launch
+│   │   │   │   │   └── xsarm_pid.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   ├── README.md
+│   │   │   │   └── src
+│   │   │   │       ├── pid.cpp
+│   │   │   │       └── xsarm_pid.cpp
+│   │   │   ├── interbotix_xsarm_puppet
+│   │   │   │   ├── bag
+│   │   │   │   │   ├── duck_dunk.bag
+│   │   │   │   │   └── widowxl_commands.bag
+│   │   │   │   ├── CMakeLists.txt
+│   │   │   │   ├── config
+│   │   │   │   │   ├── master_modes.yaml
+│   │   │   │   │   ├── playback_modes.yaml
+│   │   │   │   │   ├── puppet_modes.yaml
+│   │   │   │   │   └── record_modes.yaml
+│   │   │   │   ├── launch
+│   │   │   │   │   ├── xsarm_puppet.launch
+│   │   │   │   │   └── xsarm_puppet_single.launch
+│   │   │   │   ├── package.xml
+│   │   │   │   ├── README.md
+│   │   │   │   ├── rviz
+│   │   │   │   │   └── xsarm_puppet.rviz
+│   │   │   │   └── src
+│   │   │   │       ├── xsarm_puppet.cpp
+│   │   │   │       └── xsarm_puppet_single.cpp
+│   │   │   ├── matlab_demos
+│   │   │   │   ├── bartender.m
+│   │   │   │   ├── ee_cartesian_trajectory.m
+│   │   │   │   ├── ee_pose_components.m
+│   │   │   │   ├── ee_pose_matrix_control.m
+│   │   │   │   ├── gripper_control.m
+│   │   │   │   ├── images
+│   │   │   │   │   ├── transformation_matrix.png
+│   │   │   │   │   ├── xsarm_matlab_demos_flowchart.png
+│   │   │   │   │   └── xsarm_matlab_demos_frames.png
+│   │   │   │   ├── interbotix_build_ros1_messages.m
+│   │   │   │   ├── interbotix_matlab_ros_setup.m
+│   │   │   │   ├── joint_current_control.m
+│   │   │   │   ├── joint_position_control.m
+│   │   │   │   ├── joint_pwm_control.m
+│   │   │   │   ├── joint_trajectory_control.m
+│   │   │   │   └── README.md
+│   │   │   └── python_demos
+│   │   │       ├── bartender.py
+│   │   │       ├── ee_cartesian_trajectory.py
+│   │   │       ├── ee_pose_components.py
+│   │   │       ├── ee_pose_matrix_control.py
+│   │   │       ├── gripper_control.py
+│   │   │       ├── images
+│   │   │       │   ├── transformation_matrix.png
+│   │   │       │   ├── xsarm_python_demos_flowchart.png
+│   │   │       │   └── xsarm_python_demos_frames.png
+│   │   │       ├── joint_current_control.py
+│   │   │       ├── joint_position_control.py
+│   │   │       ├── joint_pwm_control.py
+│   │   │       ├── joint_trajectory_control.py
+│   │   │       └── README.md
+│   │   ├── images
+│   │   │   ├── xsarm_banner.png
+│   │   │   └── xsarm_irros_structure.png
+│   │   ├── install
+│   │   │   ├── amd64
+│   │   │   │   └── xsarm_amd64_install.sh
+│   │   │   ├── rpi4
+│   │   │   │   ├── xsarm_rpi4_boot.service
+│   │   │   │   ├── xsarm_rpi4_install.sh
+│   │   │   │   └── XSeries_Arm_RPi4_Quickstart.pdf
+│   │   │   └── xsarm_remote_install.sh
+│   │   ├── interbotix_ros_xsarms
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   ├── interbotix_xsarm_control
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── aloha_vx300s.yaml
+│   │   │   │   ├── aloha_wx250s.yaml
+│   │   │   │   ├── mobile_px100.yaml
+│   │   │   │   ├── mobile_wx200.yaml
+│   │   │   │   ├── mobile_wx250s.yaml
+│   │   │   │   ├── modes.yaml
+│   │   │   │   ├── px100.yaml
+│   │   │   │   ├── px150.yaml
+│   │   │   │   ├── rx150.yaml
+│   │   │   │   ├── rx200.yaml
+│   │   │   │   ├── vx250.yaml
+│   │   │   │   ├── vx300s.yaml
+│   │   │   │   ├── vx300.yaml
+│   │   │   │   ├── widowxl.yaml
+│   │   │   │   ├── wx200.yaml
+│   │   │   │   ├── wx250s.yaml
+│   │   │   │   └── wx250.yaml
+│   │   │   ├── launch
+│   │   │   │   └── xsarm_control.launch
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   ├── interbotix_xsarm_descriptions
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── launch
+│   │   │   │   ├── remote_view.launch
+│   │   │   │   └── xsarm_description.launch
+│   │   │   ├── meshes
+│   │   │   │   ├── interbotix_black.png
+│   │   │   │   ├── meshes_widowxl
+│   │   │   │   │   ├── base_link.stl
+│   │   │   │   │   ├── biceps_link_1.stl
+│   │   │   │   │   ├── finger.stl
+│   │   │   │   │   ├── forearm_link_1.stl
+│   │   │   │   │   ├── old
+│   │   │   │   │   │   ├── base_link.stl
+│   │   │   │   │   │   ├── biceps_link_1.stl
+│   │   │   │   │   │   ├── finger.stl
+│   │   │   │   │   │   ├── forearm_link_1.stl
+│   │   │   │   │   │   ├── mechanicsm__1.stl
+│   │   │   │   │   │   ├── rail_fing_supp_1.stl
+│   │   │   │   │   │   ├── shoulder_link__4__1.stl
+│   │   │   │   │   │   ├── wrist_1_1.stl
+│   │   │   │   │   │   └── wrist_2_1.stl
+│   │   │   │   │   ├── shoulder_link__4__1.stl
+│   │   │   │   │   ├── wrist_1_1.stl
+│   │   │   │   │   └── wrist_2_1.stl
+│   │   │   │   ├── mobile_px100_meshes
+│   │   │   │   │   ├── mobile_px100_1_base.stl
+│   │   │   │   │   ├── mobile_px100_2_shoulder.stl
+│   │   │   │   │   ├── mobile_px100_3_upper_arm.stl
+│   │   │   │   │   ├── mobile_px100_4_forearm.stl
+│   │   │   │   │   ├── mobile_px100_5_gripper.stl
+│   │   │   │   │   ├── mobile_px100_6_gripper_prop.stl
+│   │   │   │   │   ├── mobile_px100_7_gripper_bar.stl
+│   │   │   │   │   ├── mobile_px100_8_gripper_finger.stl
+│   │   │   │   │   └── mobile_px100_9_ar_tag.stl
+│   │   │   │   ├── mobile_wx200_meshes
+│   │   │   │   │   ├── mobile_wx200_10_ar_tag.stl
+│   │   │   │   │   ├── mobile_wx200_1_base.stl
+│   │   │   │   │   ├── mobile_wx200_2_shoulder.stl
+│   │   │   │   │   ├── mobile_wx200_3_upper_arm.stl
+│   │   │   │   │   ├── mobile_wx200_4_forearm.stl
+│   │   │   │   │   ├── mobile_wx200_5_wrist.stl
+│   │   │   │   │   ├── mobile_wx200_6_gripper.stl
+│   │   │   │   │   ├── mobile_wx200_7_gripper_prop.stl
+│   │   │   │   │   ├── mobile_wx200_8_gripper_bar.stl
+│   │   │   │   │   └── mobile_wx200_9_gripper_finger.stl
+│   │   │   │   ├── mobile_wx250s_meshes
+│   │   │   │   │   ├── mobile_wx250s_10_gripper_finger.stl
+│   │   │   │   │   ├── mobile_wx250s_11_ar_tag.stl
+│   │   │   │   │   ├── mobile_wx250s_1_base.stl
+│   │   │   │   │   ├── mobile_wx250s_2_shoulder.stl
+│   │   │   │   │   ├── mobile_wx250s_3_upper_arm.stl
+│   │   │   │   │   ├── mobile_wx250s_4_upper_forearm.stl
+│   │   │   │   │   ├── mobile_wx250s_5_lower_forearm.stl
+│   │   │   │   │   ├── mobile_wx250s_6_wrist.stl
+│   │   │   │   │   ├── mobile_wx250s_7_gripper.stl
+│   │   │   │   │   ├── mobile_wx250s_8_gripper_prop.stl
+│   │   │   │   │   └── mobile_wx250s_9_gripper_bar.stl
+│   │   │   │   ├── px100_meshes
+│   │   │   │   │   ├── px100_1_base.stl
+│   │   │   │   │   ├── px100_2_shoulder.stl
+│   │   │   │   │   ├── px100_3_upper_arm.stl
+│   │   │   │   │   ├── px100_4_forearm.stl
+│   │   │   │   │   ├── px100_5_gripper.stl
+│   │   │   │   │   ├── px100_6_gripper_prop.stl
+│   │   │   │   │   ├── px100_7_gripper_bar.stl
+│   │   │   │   │   ├── px100_8_gripper_finger.stl
+│   │   │   │   │   └── px100_9_ar_tag.stl
+│   │   │   │   ├── px150_meshes
+│   │   │   │   │   ├── px150_10_ar_tag.stl
+│   │   │   │   │   ├── px150_1_base.stl
+│   │   │   │   │   ├── px150_2_shoulder.stl
+│   │   │   │   │   ├── px150_3_upper_arm.stl
+│   │   │   │   │   ├── px150_4_forearm.stl
+│   │   │   │   │   ├── px150_5_wrist.stl
+│   │   │   │   │   ├── px150_6_gripper.stl
+│   │   │   │   │   ├── px150_7_gripper_prop.stl
+│   │   │   │   │   ├── px150_8_gripper_bar.stl
+│   │   │   │   │   └── px150_9_gripper_finger.stl
+│   │   │   │   ├── rx150_meshes
+│   │   │   │   │   ├── rx150_10_ar_tag.stl
+│   │   │   │   │   ├── rx150_1_base.stl
+│   │   │   │   │   ├── rx150_2_shoulder.stl
+│   │   │   │   │   ├── rx150_3_upper_arm.stl
+│   │   │   │   │   ├── rx150_4_forearm.stl
+│   │   │   │   │   ├── rx150_5_wrist.stl
+│   │   │   │   │   ├── rx150_6_gripper.stl
+│   │   │   │   │   ├── rx150_7_gripper_prop.stl
+│   │   │   │   │   ├── rx150_8_gripper_bar.stl
+│   │   │   │   │   └── rx150_9_gripper_finger.stl
+│   │   │   │   ├── rx200_meshes
+│   │   │   │   │   ├── rx200_10_ar_tag.stl
+│   │   │   │   │   ├── rx200_1_base.stl
+│   │   │   │   │   ├── rx200_2_shoulder.stl
+│   │   │   │   │   ├── rx200_3_upper_arm.stl
+│   │   │   │   │   ├── rx200_4_forearm.stl
+│   │   │   │   │   ├── rx200_5_wrist.stl
+│   │   │   │   │   ├── rx200_6_gripper.stl
+│   │   │   │   │   ├── rx200_7_gripper_prop.stl
+│   │   │   │   │   ├── rx200_8_gripper_bar.stl
+│   │   │   │   │   └── rx200_9_gripper_finger.stl
+│   │   │   │   ├── vx250_meshes
+│   │   │   │   │   ├── vx250_10_ar_tag.stl
+│   │   │   │   │   ├── vx250_1_base.stl
+│   │   │   │   │   ├── vx250_2_shoulder.stl
+│   │   │   │   │   ├── vx250_3_upper_arm.stl
+│   │   │   │   │   ├── vx250_4_forearm.stl
+│   │   │   │   │   ├── vx250_5_wrist.stl
+│   │   │   │   │   ├── vx250_6_gripper.stl
+│   │   │   │   │   ├── vx250_7_gripper_prop.stl
+│   │   │   │   │   ├── vx250_8_gripper_bar.stl
+│   │   │   │   │   └── vx250_9_gripper_finger.stl
+│   │   │   │   ├── vx300_meshes
+│   │   │   │   │   ├── vx300_10_ar_tag.stl
+│   │   │   │   │   ├── vx300_1_base.stl
+│   │   │   │   │   ├── vx300_2_shoulder.stl
+│   │   │   │   │   ├── vx300_3_upper_arm.stl
+│   │   │   │   │   ├── vx300_4_forearm.stl
+│   │   │   │   │   ├── vx300_5_wrist.stl
+│   │   │   │   │   ├── vx300_6_gripper.stl
+│   │   │   │   │   ├── vx300_7_gripper_prop.stl
+│   │   │   │   │   ├── vx300_8_gripper_bar.stl
+│   │   │   │   │   └── vx300_9_gripper_finger.stl
+│   │   │   │   ├── vx300s_meshes
+│   │   │   │   │   ├── vx300s_10_gripper_finger.stl
+│   │   │   │   │   ├── vx300s_11_ar_tag.stl
+│   │   │   │   │   ├── vx300s_1_base.stl
+│   │   │   │   │   ├── vx300s_2_shoulder.stl
+│   │   │   │   │   ├── vx300s_3_upper_arm.stl
+│   │   │   │   │   ├── vx300s_4_upper_forearm.stl
+│   │   │   │   │   ├── vx300s_5_lower_forearm.stl
+│   │   │   │   │   ├── vx300s_6_wrist.stl
+│   │   │   │   │   ├── vx300s_7_gripper.stl
+│   │   │   │   │   ├── vx300s_8_gripper_prop.stl
+│   │   │   │   │   └── vx300s_9_gripper_bar.stl
+│   │   │   │   ├── wx200_meshes
+│   │   │   │   │   ├── wx200_10_ar_tag.stl
+│   │   │   │   │   ├── wx200_1_base.stl
+│   │   │   │   │   ├── wx200_2_shoulder.stl
+│   │   │   │   │   ├── wx200_3_upper_arm.stl
+│   │   │   │   │   ├── wx200_4_forearm.stl
+│   │   │   │   │   ├── wx200_5_wrist.stl
+│   │   │   │   │   ├── wx200_6_gripper.stl
+│   │   │   │   │   ├── wx200_7_gripper_prop.stl
+│   │   │   │   │   ├── wx200_8_gripper_bar.stl
+│   │   │   │   │   └── wx200_9_gripper_finger.stl
+│   │   │   │   ├── wx250_meshes
+│   │   │   │   │   ├── wx250_10_ar_tag.stl
+│   │   │   │   │   ├── wx250_1_base.stl
+│   │   │   │   │   ├── wx250_2_shoulder.stl
+│   │   │   │   │   ├── wx250_3_upper_arm.stl
+│   │   │   │   │   ├── wx250_4_forearm.stl
+│   │   │   │   │   ├── wx250_5_wrist.stl
+│   │   │   │   │   ├── wx250_6_gripper.stl
+│   │   │   │   │   ├── wx250_7_gripper_prop.stl
+│   │   │   │   │   ├── wx250_8_gripper_bar.stl
+│   │   │   │   │   └── wx250_9_gripper_finger.stl
+│   │   │   │   └── wx250s_meshes
+│   │   │   │       ├── wx250s_10_gripper_finger.stl
+│   │   │   │       ├── wx250s_11_ar_tag.stl
+│   │   │   │       ├── wx250s_1_base.stl
+│   │   │   │       ├── wx250s_2_shoulder.stl
+│   │   │   │       ├── wx250s_3_upper_arm.stl
+│   │   │   │       ├── wx250s_4_upper_forearm.stl
+│   │   │   │       ├── wx250s_5_lower_forearm.stl
+│   │   │   │       ├── wx250s_6_wrist.stl
+│   │   │   │       ├── wx250s_7_gripper.stl
+│   │   │   │       ├── wx250s_8_gripper_prop.stl
+│   │   │   │       └── wx250s_9_gripper_bar.stl
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── rviz
+│   │   │   │   └── xsarm_description.rviz
+│   │   │   └── urdf
+│   │   │       ├── mobile_px100.urdf.xacro
+│   │   │       ├── mobile_wx200.urdf.xacro
+│   │   │       ├── mobile_wx250s.urdf.xacro
+│   │   │       ├── px100.urdf.xacro
+│   │   │       ├── px150.urdf.xacro
+│   │   │       ├── rx150.urdf.xacro
+│   │   │       ├── rx200.urdf.xacro
+│   │   │       ├── vx250.urdf.xacro
+│   │   │       ├── vx300s.urdf.xacro
+│   │   │       ├── vx300.urdf.xacro
+│   │   │       ├── widowxl_parsed.urdf
+│   │   │       ├── widowxl.urdf.xacro
+│   │   │       ├── wx200.urdf.xacro
+│   │   │       ├── wx250s.urdf.xacro
+│   │   │       └── wx250.urdf.xacro
+│   │   ├── interbotix_xsarm_gazebo
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── interbotix_texture.gazebo
+│   │   │   │   ├── position_controllers
+│   │   │   │   │   ├── mobile_px100_position_controllers.yaml
+│   │   │   │   │   ├── mobile_wx200_position_controllers.yaml
+│   │   │   │   │   ├── mobile_wx250s_position_controllers.yaml
+│   │   │   │   │   ├── px100_position_controllers.yaml
+│   │   │   │   │   ├── px150_position_controllers.yaml
+│   │   │   │   │   ├── rx150_position_controllers.yaml
+│   │   │   │   │   ├── rx200_position_controllers.yaml
+│   │   │   │   │   ├── vx250_position_controllers.yaml
+│   │   │   │   │   ├── vx300_position_controllers.yaml
+│   │   │   │   │   ├── vx300s_position_controllers.yaml
+│   │   │   │   │   ├── widowxl_position_controllers.yaml
+│   │   │   │   │   ├── wx200_position_controllers.yaml
+│   │   │   │   │   ├── wx250_position_controllers.yaml
+│   │   │   │   │   └── wx250s_position_controllers.yaml
+│   │   │   │   └── trajectory_controllers
+│   │   │   │       ├── mobile_px100_trajectory_controllers.yaml
+│   │   │   │       ├── mobile_wx200_trajectory_controllers.yaml
+│   │   │   │       ├── mobile_wx250s_trajectory_controllers.yaml
+│   │   │   │       ├── px100_trajectory_controllers.yaml
+│   │   │   │       ├── px150_trajectory_controllers.yaml
+│   │   │   │       ├── rx150_trajectory_controllers.yaml
+│   │   │   │       ├── rx200_trajectory_controllers.yaml
+│   │   │   │       ├── vx250_trajectory_controllers.yaml
+│   │   │   │       ├── vx300s_trajectory_controllers.yaml
+│   │   │   │       ├── vx300_trajectory_controllers.yaml
+│   │   │   │       ├── widowxl_trajectory_controllers.yaml
+│   │   │   │       ├── wx200_trajectory_controllers.yaml
+│   │   │   │       ├── wx250s_trajectory_controllers.yaml
+│   │   │   │       └── wx250_trajectory_controllers.yaml
+│   │   │   ├── launch
+│   │   │   │   └── xsarm_gazebo.launch
+│   │   │   ├── media
+│   │   │   │   └── materials
+│   │   │   │       ├── scripts
+│   │   │   │       │   └── interbotix_black.material
+│   │   │   │       └── textures
+│   │   │   │           └── interbotix_black.png
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── worlds
+│   │   │       └── xsarm_gazebo.world
+│   │   ├── interbotix_xsarm_moveit
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── chomp_planning.yaml
+│   │   │   │   ├── controllers
+│   │   │   │   │   ├── 4dof_controllers.yaml
+│   │   │   │   │   ├── 5dof_controllers.yaml
+│   │   │   │   │   ├── 6dof_controllers.yaml
+│   │   │   │   │   └── 6xldof_controllers.yaml
+│   │   │   │   ├── fake_controllers
+│   │   │   │   │   ├── 4dof_controllers.yaml
+│   │   │   │   │   ├── 5dof_controllers.yaml
+│   │   │   │   │   └── 6dof_controllers.yaml
+│   │   │   │   ├── joint_limits
+│   │   │   │   │   ├── 4dof_joint_limits.yaml
+│   │   │   │   │   ├── 5dof_joint_limits.yaml
+│   │   │   │   │   ├── 6dof_joint_limits.yaml
+│   │   │   │   │   └── 6xldof_joint_limits.yaml
+│   │   │   │   ├── kinematics.yaml
+│   │   │   │   ├── modes.yaml
+│   │   │   │   ├── ompl_planning.yaml
+│   │   │   │   ├── sensors_3d.yaml
+│   │   │   │   └── srdf
+│   │   │   │       ├── mobile_px100.srdf.xacro
+│   │   │   │       ├── mobile_wx200.srdf.xacro
+│   │   │   │       ├── mobile_wx250s.srdf.xacro
+│   │   │   │       ├── px100.srdf.xacro
+│   │   │   │       ├── px150.srdf.xacro
+│   │   │   │       ├── rx150.srdf.xacro
+│   │   │   │       ├── rx200.srdf.xacro
+│   │   │   │       ├── vx250.srdf.xacro
+│   │   │   │       ├── vx300.srdf.xacro
+│   │   │   │       ├── vx300s.srdf.xacro
+│   │   │   │       ├── widowxl.srdf.xacro
+│   │   │   │       ├── wx200.srdf.xacro
+│   │   │   │       ├── wx250.srdf.xacro
+│   │   │   │       └── wx250s.srdf.xacro
+│   │   │   ├── launch
+│   │   │   │   ├── chomp_planning_pipeline.launch.xml
+│   │   │   │   ├── default_warehouse_db.launch
+│   │   │   │   ├── joystick_control.launch
+│   │   │   │   ├── move_group.launch
+│   │   │   │   ├── moveit.rviz
+│   │   │   │   ├── moveit_rviz.launch
+│   │   │   │   ├── ompl_planning_pipeline.launch.xml
+│   │   │   │   ├── planning_context.launch
+│   │   │   │   ├── planning_pipeline.launch.xml
+│   │   │   │   ├── run_benchmark_ompl.launch
+│   │   │   │   ├── sensor_manager.launch.xml
+│   │   │   │   ├── setup_assistant.launch
+│   │   │   │   ├── trajectory_execution.launch.xml
+│   │   │   │   ├── warehouse.launch
+│   │   │   │   ├── warehouse_settings.launch.xml
+│   │   │   │   ├── xsarm_moveit_controller_manager.launch.xml
+│   │   │   │   ├── xsarm_moveit.launch
+│   │   │   │   └── xsarm_moveit_sensor_manager.launch.xml
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   ├── interbotix_xsarm_perception
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   └── filter_params.yaml
+│   │   │   ├── launch
+│   │   │   │   └── xsarm_perception.launch
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── rviz
+│   │   │   │   └── xsarm_perception.rviz
+│   │   │   └── scripts
+│   │   │       ├── block_organizer.py
+│   │   │       ├── chessboard_cleanup.py
+│   │   │       ├── color_sorter.py
+│   │   │       ├── pick_place.py
+│   │   │       └── size_organizer.py
+│   │   ├── interbotix_xsarm_ros_control
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   ├── 4dof_controllers.yaml
+│   │   │   │   ├── 5dof_controllers.yaml
+│   │   │   │   ├── 6dof_controllers.yaml
+│   │   │   │   ├── 6xldof_controllers.yaml
+│   │   │   │   ├── hardware.yaml
+│   │   │   │   └── modes.yaml
+│   │   │   ├── launch
+│   │   │   │   └── xsarm_ros_control.launch
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── LICENSE
+│   └── README.md
+├── interbotix_ros_manipulators.zip
+├── interbotix_ros_toolboxes
+│   ├── images
+│   │   ├── toolbox_banner.png
+│   │   └── toolbox_repo_structure.png
+│   ├── interbotix_common_toolbox
+│   │   ├── interbotix_common_modules
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── setup.py
+│   │   │   └── src
+│   │   │       └── interbotix_common_modules
+│   │   │           ├── angle_manipulation.py
+│   │   │           ├── angle_manipulation.pyc
+│   │   │           ├── geometry.py
+│   │   │           ├── __init__.py
+│   │   │           └── __pycache__
+│   │   │               ├── angle_manipulation.cpython-36.pyc
+│   │   │               └── angle_manipulation.cpython-38.pyc
+│   │   ├── interbotix_common_toolbox
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   ├── interbotix_landmark_modules
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── images
+│   │   │   │   └── landmark_manager.png
+│   │   │   ├── landmarks
+│   │   │   │   └── landmarks.yaml
+│   │   │   ├── launch
+│   │   │   │   ├── landmark.launch
+│   │   │   │   ├── landmark_manager.launch
+│   │   │   │   └── tf_map_to_landmark.launch
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── scripts
+│   │   │   │   ├── landmark_finder
+│   │   │   │   ├── landmark_manager
+│   │   │   │   └── tf_map_to_landmark
+│   │   │   ├── setup.py
+│   │   │   ├── src
+│   │   │   │   └── interbotix_landmark_modules
+│   │   │   │       ├── __init__.py
+│   │   │   │       └── landmark.py
+│   │   │   └── test
+│   │   │       ├── test_landmark.py
+│   │   │       └── test-landmark.test
+│   │   ├── interbotix_moveit_interface
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── images
+│   │   │   │   ├── moveit_interface_flowchart.png
+│   │   │   │   └── moveit_interface_gui.png
+│   │   │   ├── include
+│   │   │   │   └── interbotix_moveit_interface
+│   │   │   │       └── moveit_interface_obj.h
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── scripts
+│   │   │   │   ├── moveit_interface_gui
+│   │   │   │   └── moveit_python_interface
+│   │   │   ├── src
+│   │   │   │   ├── moveit_interface.cpp
+│   │   │   │   └── moveit_interface_obj.cpp
+│   │   │   └── srv
+│   │   │       └── MoveItPlan.srv
+│   │   └── interbotix_tf_tools
+│   │       ├── CMakeLists.txt
+│   │       ├── config
+│   │       │   └── tf_rebroadcaster.yaml
+│   │       ├── include
+│   │       │   └── interbotix_tf_tools
+│   │       │       └── tf_rebroadcaster.h
+│   │       ├── launch
+│   │       │   └── tf_rebroadcaster.launch
+│   │       ├── package.xml
+│   │       ├── README.md
+│   │       └── src
+│   │           └── tf_rebroadcaster.cpp
+│   ├── interbotix_perception_toolbox
+│   │   ├── interbotix_perception_modules
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── config
+│   │   │   │   └── tags.yaml
+│   │   │   ├── images
+│   │   │   │   ├── armtag_tuner_gui.png
+│   │   │   │   ├── gui
+│   │   │   │   │   └── icon
+│   │   │   │   │       └── Interbotix_Circle.png
+│   │   │   │   ├── pointcloud_tuner_gui.png
+│   │   │   │   └── tags
+│   │   │   │       ├── tag41_12_00005.png
+│   │   │   │       ├── tag41_12_00005_printoff.pdf
+│   │   │   │       ├── tag41_12_00005.svg
+│   │   │   │       ├── tag41_12_00413.png
+│   │   │   │       ├── tag41_12_00413.svg
+│   │   │   │       ├── tag41_12_00820.png
+│   │   │   │       ├── tag41_12_00820.svg
+│   │   │   │       ├── tag41_12_00875.png
+│   │   │   │       ├── tag41_12_00875.svg
+│   │   │   │       ├── tag41_12_01050.png
+│   │   │   │       └── tag41_12_01050.svg
+│   │   │   ├── launch
+│   │   │   │   ├── apriltag.launch
+│   │   │   │   ├── armtag.launch
+│   │   │   │   ├── pc_filter.launch
+│   │   │   │   ├── picture_snapper.launch
+│   │   │   │   └── static_transform_pub.launch
+│   │   │   ├── msg
+│   │   │   │   └── ClusterInfo.msg
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── scripts
+│   │   │   │   ├── armtag_tuner_gui
+│   │   │   │   ├── picture_snapper
+│   │   │   │   ├── pointcloud_tuner_gui
+│   │   │   │   └── static_trans_pub
+│   │   │   ├── setup.py
+│   │   │   ├── src
+│   │   │   │   ├── interbotix_perception_modules
+│   │   │   │   │   ├── apriltag.py
+│   │   │   │   │   ├── armtag.py
+│   │   │   │   │   ├── __init__.py
+│   │   │   │   │   └── pointcloud.py
+│   │   │   │   ├── perception_pipeline.cpp
+│   │   │   │   └── ui
+│   │   │   │       ├── armtagtunergui.ui
+│   │   │   │       └── pointcloudtunergui.ui
+│   │   │   └── srv
+│   │   │       ├── ClusterInfoArray.srv
+│   │   │       ├── FilterParams.srv
+│   │   │       └── SnapPicture.srv
+│   │   └── interbotix_perception_toolbox
+│   │       ├── CMakeLists.txt
+│   │       ├── package.xml
+│   │       └── README.md
+│   ├── interbotix_rpi_toolbox
+│   │   ├── CATKIN_IGNORE
+│   │   ├── images
+│   │   │   └── rpi_banner.png
+│   │   ├── interbotix_rpi_modules
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── msg
+│   │   │   │   └── PixelCommands.msg
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── scripts
+│   │   │   │   └── rpi_pixels
+│   │   │   ├── setup.py
+│   │   │   └── src
+│   │   │       └── interbotix_rpi_modules
+│   │   │           ├── __init__.py
+│   │   │           └── neopixels.py
+│   │   ├── interbotix_rpi_toolbox
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── interbotix_ux_toolbox
+│   │   ├── CATKIN_IGNORE
+│   │   ├── interbotix_ux_modules
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── setup.py
+│   │   │   └── src
+│   │   │       └── interbotix_ux_modules
+│   │   │           ├── arm.py
+│   │   │           ├── core.py
+│   │   │           ├── gripper.py
+│   │   │           ├── __init__.py
+│   │   │           └── mr_descriptions.py
+│   │   ├── interbotix_ux_ros_control
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── include
+│   │   │   │   └── interbotix_ux_ros_control
+│   │   │   │       └── ux_hardware_interface_obj.h
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── src
+│   │   │       ├── ux_hardware_interface.cpp
+│   │   │       └── ux_hardware_interface_obj.cpp
+│   │   └── interbotix_ux_toolbox
+│   │       ├── CMakeLists.txt
+│   │       ├── package.xml
+│   │       └── README.md
+│   ├── interbotix_xs_toolbox
+│   │   ├── interbotix_xs_modules
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   ├── setup.py
+│   │   │   └── src
+│   │   │       └── interbotix_xs_modules
+│   │   │           ├── arm.py
+│   │   │           ├── arm.pyc
+│   │   │           ├── core.py
+│   │   │           ├── core.pyc
+│   │   │           ├── create3.py
+│   │   │           ├── gripper.py
+│   │   │           ├── gripper.pyc
+│   │   │           ├── hexapod.py
+│   │   │           ├── __init__.py
+│   │   │           ├── InterbotixArmXSInterface.m
+│   │   │           ├── InterbotixGripperXSInterface.m
+│   │   │           ├── InterbotixGripperXS.m
+│   │   │           ├── InterbotixManipulatorXS.m
+│   │   │           ├── InterbotixRobotXSCore.m
+│   │   │           ├── kobuki.py
+│   │   │           ├── locobot.py
+│   │   │           ├── mr_descriptions.m
+│   │   │           ├── mr_descriptions.py
+│   │   │           ├── mr_descriptions.pyc
+│   │   │           ├── __pycache__
+│   │   │           │   ├── arm.cpython-38.pyc
+│   │   │           │   ├── core.cpython-38.pyc
+│   │   │           │   ├── gripper.cpython-38.pyc
+│   │   │           │   └── mr_descriptions.cpython-38.pyc
+│   │   │           └── turret.py
+│   │   ├── interbotix_xs_ros_control
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── include
+│   │   │   │   └── interbotix_xs_ros_control
+│   │   │   │       └── xs_hardware_interface_obj.h
+│   │   │   ├── package.xml
+│   │   │   ├── README.md
+│   │   │   └── src
+│   │   │       ├── xs_hardware_interface.cpp
+│   │   │       └── xs_hardware_interface_obj.cpp
+│   │   ├── interbotix_xs_rviz
+│   │   │   ├── CMakeLists.txt
+│   │   │   ├── icons
+│   │   │   │   └── classes
+│   │   │   │       └── Interbotix Control Panel.png
+│   │   │   ├── images
+│   │   │   │   ├── control_panel_w_ns.png
+│   │   │   │   ├── control_panel_wo_ns.png
+│   │   │   │   └── xs_rviz_add_panel.png
+│   │   │   ├── include
+│   │   │   │   └── interbotix_xs_rviz
+│   │   │   │       ├── interbotix_control_panel.hpp
+│   │   │   │       └── xs_register_descriptions.h
+│   │   │   ├── package.xml
+│   │   │   ├── plugin_description.xml
+│   │   │   ├── README.md
+│   │   │   └── src
+│   │   │       ├── interbotix_control_panel.cpp
+│   │   │       └── ui
+│   │   │           └── interbotix_control_panel.ui
+│   │   └── interbotix_xs_toolbox
+│   │       ├── CMakeLists.txt
+│   │       ├── package.xml
+│   │       └── README.md
+│   ├── LICENSE
+│   ├── README.md
+│   └── third_party_libraries
+│       ├── ModernRobotics
+│       │   ├── LICENSE
+│       │   ├── mr
+│       │   │   ├── Adjoint.m
+│       │   │   ├── ad.m
+│       │   │   ├── AxisAng3.m
+│       │   │   ├── AxisAng6.m
+│       │   │   ├── CartesianTrajectory.m
+│       │   │   ├── ComputedTorque.m
+│       │   │   ├── CubicTimeScaling.m
+│       │   │   ├── DistanceToSE3.m
+│       │   │   ├── DistanceToSO3.m
+│       │   │   ├── EndEffectorForces.m
+│       │   │   ├── EulerStep.m
+│       │   │   ├── FKinBody.m
+│       │   │   ├── FKinSpace.m
+│       │   │   ├── ForwardDynamics.m
+│       │   │   ├── ForwardDynamicsTrajectory.m
+│       │   │   ├── GravityForces.m
+│       │   │   ├── IKinBody.m
+│       │   │   ├── IKinSpace.m
+│       │   │   ├── InverseDynamics.m
+│       │   │   ├── InverseDynamicsTrajectory.m
+│       │   │   ├── JacobianBody.m
+│       │   │   ├── JacobianSpace.m
+│       │   │   ├── JointTrajectory.m
+│       │   │   ├── MassMatrix.m
+│       │   │   ├── MatrixExp3.m
+│       │   │   ├── MatrixExp6.m
+│       │   │   ├── MatrixLog3.m
+│       │   │   ├── MatrixLog6.m
+│       │   │   ├── NearZero.m
+│       │   │   ├── Normalize.m
+│       │   │   ├── ProjectToSE3.m
+│       │   │   ├── ProjectToSO3.m
+│       │   │   ├── QuinticTimeScaling.m
+│       │   │   ├── RotInv.m
+│       │   │   ├── RpToTrans.m
+│       │   │   ├── ScrewToAxis.m
+│       │   │   ├── ScrewTrajectory.m
+│       │   │   ├── se3ToVec.m
+│       │   │   ├── SimulateControl.m
+│       │   │   ├── so3ToVec.m
+│       │   │   ├── TestIfSE3.m
+│       │   │   ├── TestIfSO3.m
+│       │   │   ├── TransInv.m
+│       │   │   ├── TransToRp.m
+│       │   │   ├── VecTose3.m
+│       │   │   ├── VecToso3.m
+│       │   │   └── VelQuadraticForces.m
+│       │   └── README.md
+│       └── README.md
+├── interbotix_ros_toolboxes.zip
+├── widowxl_moveit_config_oj
+│   ├── CMakeLists.txt
+│   ├── config
+│   │   ├── cartesian_limits.yaml
+│   │   ├── chomp_planning.yaml
+│   │   ├── fake_controllers.yaml
+│   │   ├── joint_limits.yaml
+│   │   ├── kinematics.yaml
+│   │   ├── ompl_planning.yaml
+│   │   ├── ros_controllers.yaml
+│   │   ├── sensors_3d.yaml
+│   │   └── widowxl.srdf
+│   ├── geometry_msgs.msg
+│   ├── launch
+│   │   ├── chomp_planning_pipeline.launch.xml
+│   │   ├── default_warehouse_db.launch
+│   │   ├── demo_gazebo.launch
+│   │   ├── demo.launch
+│   │   ├── fake_moveit_controller_manager.launch.xml
+│   │   ├── gazebo.launch
+│   │   ├── joystick_control.launch
+│   │   ├── move_group.launch
+│   │   ├── moveit.rviz
+│   │   ├── moveit_rviz.launch
+│   │   ├── ompl_planning_pipeline.launch.xml
+│   │   ├── pilz_industrial_motion_planner_planning_pipeline.launch.xml
+│   │   ├── planning_context.launch
+│   │   ├── planning_pipeline.launch.xml
+│   │   ├── ros_controllers.launch
+│   │   ├── run_benchmark_ompl.launch
+│   │   ├── sensor_manager.launch.xml
+│   │   ├── setup_assistant.launch
+│   │   ├── trajectory_execution.launch.xml
+│   │   ├── warehouse.launch
+│   │   ├── warehouse_settings.launch.xml
+│   │   ├── widowxl_moveit_controller_manager.launch.xml
+│   │   └── widowxl_moveit_sensor_manager.launch.xml
+│   ├── package.xml
+│   ├── scripts
+│   │   ├── basic_pick_place.py
+│   │   ├── colour_publisher.py
+│   │   ├── forward_kinematics.py
+│   │   ├── frag_ik.py
+│   │   ├── ik_example.py
+│   │   ├── ik.py
+│   │   ├── ik_solver.py
+│   │   └── ik_test.py
+│   └── widowx_arm.srdf
+└── ΥΠΕΥΘΥΝΗ-ΔΗΛΩΣΗ-ΓΙΑ-ΔΙΠΛΩΜΑΤΙΚΗ-ΕΡΓΑΣΙΑ-2023.doc
+
+288 directories, 1005 files
